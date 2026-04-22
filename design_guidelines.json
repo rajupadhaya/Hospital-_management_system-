@@ -1,0 +1,174 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "E1 - Modern Clinical",
+      "tone": "Trust, Efficiency, Calm, Professional, Modern",
+      "principles": [
+        "Fusion over Imitation: Mix Clinical Precision with Wellness Warmth",
+        "Emotion First: Calm and Reassuring",
+        "Content is king: Data Clarity",
+        "Zoom in: Focus on vital stats",
+        "Negative Space: Reduce cognitive load for medical staff"
+      ]
+    },
+    "theme": {
+      "mode": "light",
+      "strategy": "Modern Clinical - Clean, White-Dominant with Electric Blue Accents",
+      "radius": "0.75rem",
+      "font_heading": "Manrope",
+      "font_body": "DM Sans"
+    },
+    "colors": {
+      "primary": "#2563EB",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#EFF6FF",
+      "secondary_foreground": "#1E40AF",
+      "accent": "#F1F5F9",
+      "accent_foreground": "#0F172A",
+      "background": "#FFFFFF",
+      "foreground": "#0F172A",
+      "muted": "#F8FAFC",
+      "muted_foreground": "#64748B",
+      "card": "#FFFFFF",
+      "card_foreground": "#0F172A",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#2563EB",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "chart": {
+        "1": "#2563EB",
+        "2": "#64748B",
+        "3": "#10B981",
+        "4": "#F59E0B",
+        "5": "#EF4444"
+      }
+    },
+    "typography": {
+      "headings": {
+        "family": "Manrope, sans-serif",
+        "weights": {
+          "normal": 500,
+          "bold": 700,
+          "extra_bold": 800
+        },
+        "sizes": {
+          "h1": "text-4xl md:text-5xl tracking-tight font-bold",
+          "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+          "h3": "text-2xl md:text-3xl font-semibold",
+          "h4": "text-xl font-semibold"
+        }
+      },
+      "body": {
+        "family": "DM Sans, sans-serif",
+        "sizes": {
+          "base": "text-base leading-relaxed",
+          "sm": "text-sm leading-relaxed",
+          "xs": "text-xs tracking-wide uppercase font-medium text-muted-foreground"
+        }
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "item_gap": "gap-4 md:gap-6",
+      "card_padding": "p-6"
+    },
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "card": "0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06)",
+      "hover": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)"
+    },
+    "layout_strategies": {
+      "dashboard": "Bento Grid - High Density Mode (Section 2, Mode B)",
+      "marketing": "Asymmetrical 'Tetris' Grid (Section 2, Mode A)",
+      "form": "Single column max-w-lg mx-auto for focus"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-xl px-6 py-3 font-medium transition-all shadow-sm hover:shadow-md active:scale-95",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-xl px-6 py-3 font-medium transition-all",
+      "ghost": "hover:bg-accent hover:text-accent-foreground rounded-xl px-4 py-2 transition-all"
+    },
+    "cards": {
+      "base": "bg-card text-card-foreground rounded-xl border border-border shadow-card p-6 transition-all hover:shadow-hover",
+      "glass": "bg-white/80 backdrop-blur-xl border border-white/20 shadow-soft"
+    },
+    "inputs": {
+      "base": "flex h-11 w-full rounded-xl border border-input bg-transparent px-3 py-1 text-sm shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "badges": {
+      "base": "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
+      "success": "border-transparent bg-green-100 text-green-700 hover:bg-green-200",
+      "warning": "border-transparent bg-yellow-100 text-yellow-700 hover:bg-yellow-200",
+      "error": "border-transparent bg-red-100 text-red-700 hover:bg-red-200",
+      "blue": "border-transparent bg-blue-100 text-blue-700 hover:bg-blue-200"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_reception": {
+        "url": "https://images.unsplash.com/photo-1764727291644-5dcb0b1a0375?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob3NwaXRhbCUyMHJlY2VwdGlvbiUyMGRlc2slMjBicmlnaHQlMjBjbGVhbnxlbnwwfHx8fDE3NzM0Nzc0MDJ8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Modern Hospital Reception"
+      },
+      "doctors": [
+        {
+          "url": "https://images.pexels.com/photos/6749773/pexels-photo-6749773.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "alt": "Dr. Sarah Mitchell",
+          "specialty": "Cardiology"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1758691463393-a2aa9900af8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxkb2N0b3IlMjB3aXRoJTIwc3RldGhvc2NvcGUlMjBzbWlsaW5nJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzczNDc3NDA0fDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Dr. James Wilson",
+          "specialty": "Neurology"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1758691463582-11aea602cd4a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHw0fHxkb2N0b3IlMjB3aXRoJTIwc3RldGhvc2NvcGUlMjBzbWlsaW5nJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzczNDc3NDA0fDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Dr. Michael Chen",
+          "specialty": "Pediatrics"
+        }
+      ],
+      "patients": [
+        {
+          "url": "https://images.unsplash.com/photo-1671718648167-6b209c182480?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxwb3J0cmFpdCUyMG9mJTIwc21pbGluZyUyMG1hbiUyMGNhc3VhbCUyMGhlYWRzaG90fGVufDB8fHx8MTc3MzQ3NzQwMnww&ixlib=rb-4.1.0&q=85",
+          "alt": "Patient John Doe"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1634552516330-ab1ccc0f605e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxwb3J0cmFpdCUyMG9mJTIwc21pbGluZyUyMHdvbWFuJTIwY2FzdWFsJTIwaGVhZHNob3R8ZW58MHx8fHwxNzczNDc3NDAzfDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Patient Jane Smith"
+        }
+      ]
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, size 20px for UI, 24px for Nav"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' if not present (it is in package.json).",
+    "Use 'Manrope' for all Headings (H1-H4) and 'DM Sans' for body text. Add these fonts via Google Fonts in index.html or import in CSS.",
+    "Implement a Sidebar Navigation for the Dashboard with specific roles: Admin, Doctor, Receptionist, Patient.",
+    "For the Dashboard, use the 'Bento Grid' layout (Mode B) from the Design Persona.",
+    "Use 'Electric Blue' (#2563EB) as the primary action color. Do NOT use Teal or Purple for CTAs.",
+    "Ensure all Cards have 'rounded-xl' and 'shadow-sm' by default, elevating to 'shadow-md' on hover.",
+    "For the Patient Portal, use a softer, welcoming vibe with more white space and the 'Organic & Earthy' archetype influence (calm).",
+    "Use 'sonner' for all toast notifications.",
+    "Add 'data-testid' to all interactive elements."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all.",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; }.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER: use AI assistant Emoji characters like 🤖 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN"
+  ]
+}
